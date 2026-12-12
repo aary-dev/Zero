@@ -1,0 +1,32 @@
+age = 15
+
+if age >= 18 {
+    print("Adult")
+} else {
+    print("Under 18")
+}
+
+counter = 0
+
+while counter < 5 {
+    print(counter)
+    counter = counter + 1
+}
+
+for i in 0..5 {
+    print(i * 10)
+}
+
+total = 0
+
+for n in 1..101 {
+    total = total + n
+}
+
+print(total)
+
+if total == 5050 {
+    print("All tests passed")
+} else {
+    print("Test failed")
+}

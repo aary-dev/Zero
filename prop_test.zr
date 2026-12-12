@@ -1,0 +1,28 @@
+a = 10
+b = a * 20
+c = b + 100
+d = c * 5
+e = d - 500
+f = e / 2
+g = f + 1000
+h = g * 10
+
+print(h)
+
+x = 100
+y = 200
+z = x + y
+
+print(z)
+
+width = 1920
+height = 1080
+pixels = width * height
+
+print(pixels)
+
+speed = 50
+time = 20
+distance = speed * time
+
+print(distance)

@@ -1,0 +1,17 @@
+fn square(n) => n ** 2
+fn half(n) => n / 2.0
+data = [1,2,3,4]
+for i in 0..4 {
+ data[i] = square(data[i])
+}
+print(data)
+print(half(7))
+print(17 % 5, -12 / 3, 2 ** 10)
+print(5 >= 3 && 2 != 4)
+a = [[1.0,2.0],[3.0,4.0]]
+b = [[5.0,6.0],[7.0,8.0]]
+print(a @ b)
+par k in 0..4 {
+ data[k] = k * 3
+}
+print(data)

@@ -1,0 +1,43 @@
+x = 100
+y = 3.14159
+name = "Zero"
+active = true
+
+fn add(a, b) => a + b
+
+fn square(x) => x ** 2
+
+fn multiply(a, b) => a * b
+
+result = add(10, 20)
+
+print(result)
+print(square(12))
+
+if x >= 50 {
+    print("Success")
+} else {
+    print("Failed")
+}
+
+for i in 0..100 {
+    print(square(i))
+}
+
+data = [0, 0, 0, 0, 0]
+
+par i in 0..5 {
+    data[i] = i * 2
+}
+
+a = [[1, 2], [3, 4]]
+b = [[5, 6], [7, 8]]
+
+gpu {
+    result = a @ b
+}
+
+model Brain {
+    tensor weights
+    tensor bias
+}

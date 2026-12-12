@@ -1,0 +1,18 @@
+x = "Hello" * 100
+
+age = 15
+age = "Fifteen"
+
+numbers = [1, 2, "Three"]
+
+if 100 {
+    print("Invalid")
+}
+
+data = [1, 2, 3]
+value = data[10]
+
+a = [[1, 2, 3], [4, 5, 6]]
+b = [[1, 2], [3, 4]]
+
+result = a @ b
