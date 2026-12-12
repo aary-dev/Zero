@@ -1,0 +1,16 @@
+/target/
+.DS_Store
+*.bak
+*.s
+# Executables generated from the included samples
+/control_test
+/ir_test
+/main
+/opt_test
+/prop_test
+/runtime_test
+/suite
+/test
+
+/hello
+/squares
